@@ -1,0 +1,130 @@
+[
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/builtin.o",
+      "src/builtin.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/builtin.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/builtin.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/executor.o",
+      "src/executor.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/executor.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/executor.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/main.o",
+      "src/main.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/main.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/main.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/parser.o",
+      "src/parser.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/parser.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/parser.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/pipeline.o",
+      "src/pipeline.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/pipeline.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/pipeline.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/redirect.o",
+      "src/redirect.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/redirect.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/redirect.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/shell.o",
+      "src/shell.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/shell.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/shell.o"
+  },
+  {
+    "arguments": [
+      "/usr/bin/gcc",
+      "-Wall",
+      "-Wextra",
+      "-g",
+      "-Iinclude",
+      "-c",
+      "-o",
+      "src/signal.o",
+      "src/signal.c"
+    ],
+    "directory": "/home/nihil/Downloads/learning/OS/src/nshell",
+    "file": "/home/nihil/Downloads/learning/OS/src/nshell/src/signal.c",
+    "output": "/home/nihil/Downloads/learning/OS/src/nshell/src/signal.o"
+  }
+]
